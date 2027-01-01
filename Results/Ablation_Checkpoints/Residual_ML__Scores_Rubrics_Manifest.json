@@ -1,0 +1,34 @@
+{
+    "status": "PASS",
+    "strategy": "Residual_ML",
+    "feature_set": "Scores_Rubrics",
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Zero_Rubric_Ratio",
+        "Full_Rubric_Ratio",
+        "Partial_Rubric_Ratio",
+        "Rubric_Score_Std",
+        "Min_Rubric_Score",
+        "Max_Rubric_Score",
+        "Arithmetic_Error",
+        "ASL_Zero_Rubric_Ratio",
+        "ASL_Full_Rubric_Ratio",
+        "ASL_Partial_Rubric_Ratio",
+        "ASL_Rubric_Score_Std",
+        "ASL_Min_Rubric_Score",
+        "ASL_Max_Rubric_Score",
+        "ASL_Arithmetic_Error",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference"
+    ],
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "prediction_count": 6780,
+    "outputs": {
+        "predictions": "2eae250e7bc9328cf0ff8e50c1d89e94db36a31727a09a3b8953ba01310818e4",
+        "parameters": "21bf84b0ea43c99220177a3ae6f421212e277f01c7d271980480af508c40a776",
+        "search": "c14306bff9fd13c2ca3b8ddd92b943248c218f1cdc123253f27fad1631726a63"
+    }
+}

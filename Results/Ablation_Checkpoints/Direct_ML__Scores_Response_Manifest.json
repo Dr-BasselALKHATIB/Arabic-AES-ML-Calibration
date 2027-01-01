@@ -1,0 +1,23 @@
+{
+    "status": "PASS",
+    "strategy": "Direct_ML",
+    "feature_set": "Scores_Response",
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference",
+        "Potential Mark",
+        "Word_Count",
+        "Character_Count"
+    ],
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "prediction_count": 6780,
+    "outputs": {
+        "predictions": "374b5e570cb5a944e0d8d7cc9559e770416157a8e01d331262f70909501092fd",
+        "parameters": "821ac010ae7a39bef2c91cf1139d1826e3549d0d9df26e1735669a3e14af6a6e",
+        "search": "2fc990e6abf7c6935aa35c8787530184badf44bff3fc5b26c8e2ff10154863f2"
+    }
+}

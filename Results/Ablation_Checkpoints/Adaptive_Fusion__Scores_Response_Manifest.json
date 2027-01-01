@@ -1,0 +1,23 @@
+{
+    "status": "PASS",
+    "strategy": "Adaptive_Fusion",
+    "feature_set": "Scores_Response",
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference",
+        "Potential Mark",
+        "Word_Count",
+        "Character_Count"
+    ],
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "prediction_count": 6780,
+    "outputs": {
+        "predictions": "a0617935554727c5549cef2d17a5001905fcf522c61fb979a6bd35b32eb0b996",
+        "parameters": "6f92d8a6a845286656403069f2593747a35093418e457a22f68e82d8796e0ffb",
+        "search": "956828d0f35e1daaee2d5c94d89987599693d812df69c1f7fc400359b18b3adb"
+    }
+}

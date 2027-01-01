@@ -1,0 +1,34 @@
+{
+    "status": "PASS",
+    "strategy": "Adaptive_Fusion",
+    "feature_set": "Scores_Rubrics",
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Zero_Rubric_Ratio",
+        "Full_Rubric_Ratio",
+        "Partial_Rubric_Ratio",
+        "Rubric_Score_Std",
+        "Min_Rubric_Score",
+        "Max_Rubric_Score",
+        "Arithmetic_Error",
+        "ASL_Zero_Rubric_Ratio",
+        "ASL_Full_Rubric_Ratio",
+        "ASL_Partial_Rubric_Ratio",
+        "ASL_Rubric_Score_Std",
+        "ASL_Min_Rubric_Score",
+        "ASL_Max_Rubric_Score",
+        "ASL_Arithmetic_Error",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference"
+    ],
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "prediction_count": 6780,
+    "outputs": {
+        "predictions": "36c1a2ce202993e729de06eead74c4f223682dd1dd3b7def80c8e8f911a4f995",
+        "parameters": "33fe97296afc28c96e52981e3e614e7746490e96d4a18dd9694891b241cd1cc8",
+        "search": "d9f01444050f3fe45e66b27db55e304cea896468e924bd148a25fbf23e45b9de"
+    }
+}

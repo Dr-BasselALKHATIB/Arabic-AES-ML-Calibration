@@ -1,0 +1,25 @@
+﻿Protocol,Held_Out,Strategy,Feature_Set,Model,Parameters,Inner_MAE,Training_Responses,Testing_Responses,Elapsed_Seconds
+Cross_Question,Q1,Direct_ML,Scores_All_Rubrics,Ridge,"{""alpha"": 1.0}",0.13846243322018867,1077,279,0.62213761100065312
+Cross_Question,Q1,Direct_ML,Scores_All_Rubrics,RandomForest,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14425492752936514,1077,279,36.232827497000471
+Cross_Question,Q1,Direct_ML,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14077368213531641,1077,279,24.033153177000713
+Cross_Question,Q1,Direct_ML,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.14355213891844124,1077,279,22.263487894999344
+Cross_Question,Q2,Direct_ML,Scores_All_Rubrics,Ridge,"{""alpha"": 1.0}",0.14076902954134055,1077,279,0.27541790800023591
+Cross_Question,Q2,Direct_ML,Scores_All_Rubrics,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14391017743910919,1077,279,35.202803507998397
+Cross_Question,Q2,Direct_ML,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 5, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13695681495654752,1077,279,26.407281462001265
+Cross_Question,Q2,Direct_ML,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14069439061466674,1077,279,20.593784217000575
+Cross_Question,Q3,Direct_ML,Scores_All_Rubrics,Ridge,"{""alpha"": 10.0}",0.1375958464297142,1079,277,0.30058748299961735
+Cross_Question,Q3,Direct_ML,Scores_All_Rubrics,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14275272305957529,1079,277,35.18900861200018
+Cross_Question,Q3,Direct_ML,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14165056120382621,1079,277,26.608731242999056
+Cross_Question,Q3,Direct_ML,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.14176802284610654,1079,277,21.684859053999389
+Cross_Question,Q4,Direct_ML,Scores_All_Rubrics,Ridge,"{""alpha"": 100.0}",0.14479092651074776,1183,173,0.88632067700018524
+Cross_Question,Q4,Direct_ML,Scores_All_Rubrics,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14471826804903068,1183,173,37.574974086001021
+Cross_Question,Q4,Direct_ML,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14574478042104769,1183,173,27.520964166998965
+Cross_Question,Q4,Direct_ML,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.1476629052692619,1183,173,22.051798242000586
+Cross_Question,Q5,Direct_ML,Scores_All_Rubrics,Ridge,"{""alpha"": 100.0}",0.13540978423047606,1186,170,0.29663793300096586
+Cross_Question,Q5,Direct_ML,Scores_All_Rubrics,RandomForest,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13734885241544639,1186,170,37.722450708999531
+Cross_Question,Q5,Direct_ML,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13441252552307295,1186,170,26.458170662999692
+Cross_Question,Q5,Direct_ML,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.13539296537258549,1186,170,24.035134888999892
+Cross_Question,Q6,Direct_ML,Scores_All_Rubrics,Ridge,"{""alpha"": 10.0}",0.13740679337780229,1178,178,0.27589785100099107
+Cross_Question,Q6,Direct_ML,Scores_All_Rubrics,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14110972254411824,1178,178,36.48642800900052
+Cross_Question,Q6,Direct_ML,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13926968485263633,1178,178,27.613656355000785
+Cross_Question,Q6,Direct_ML,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.14043460868255714,1178,178,22.761598676999711

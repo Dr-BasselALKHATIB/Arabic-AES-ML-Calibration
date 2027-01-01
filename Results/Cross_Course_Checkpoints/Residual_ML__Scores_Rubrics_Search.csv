@@ -1,0 +1,91 @@
+﻿Candidate_ID,Model,Strategy,Parameters,Inner_MAE,Inner_Responses,Protocol,Held_Out,Feature_Set
+1,Ridge,Residual_ML,"{""alpha"": 0.01}",0.15242724812717801,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+2,Ridge,Residual_ML,"{""alpha"": 0.1}",0.15189624429068599,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+3,Ridge,Residual_ML,"{""alpha"": 1.0}",0.14644360898074368,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+4,Ridge,Residual_ML,"{""alpha"": 10.0}",0.13903656298912162,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+5,Ridge,Residual_ML,"{""alpha"": 100.0}",0.12477601676605826,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+1,RandomForest,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.1264221183636311,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+2,RandomForest,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.12264960020398279,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+3,RandomForest,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.11661511040567163,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+4,RandomForest,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.12528137973580852,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+5,RandomForest,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.12293755030088845,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+6,RandomForest,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.11700632033845196,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+7,RandomForest,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.12572364121292146,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+8,RandomForest,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.12297224051946434,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+9,RandomForest,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.11700632033845196,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+10,RandomForest,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.12576885539325838,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+11,RandomForest,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.12297224051946434,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+12,RandomForest,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.11700632033845196,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+1,ExtraTrees,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.12555114908568402,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+2,ExtraTrees,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.1219421031196438,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+3,ExtraTrees,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.12068196185831762,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+4,ExtraTrees,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.12830903491898754,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+5,ExtraTrees,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.12158985213033041,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+6,ExtraTrees,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.12207608025999696,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+7,ExtraTrees,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13088778131010195,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+8,ExtraTrees,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.12137923120129965,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+9,ExtraTrees,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.12193154138157188,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+10,ExtraTrees,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13096186599550141,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+11,ExtraTrees,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.12137833877357151,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+12,ExtraTrees,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.12193154138157188,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+1,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.12942063303057744,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+2,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.12839043748467086,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+3,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.12330565718708114,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+4,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.1224730968239362,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+5,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.1285380428944268,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+6,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13168281249206085,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+7,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.12289334074818144,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+8,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.12245404025691836,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+9,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.12897173016391081,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+10,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13275661102906669,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+11,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.12390475774830476,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+12,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.12335384240631135,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+13,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.13597772598946201,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+14,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14303621766912189,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+15,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.12386667726134712,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+16,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.12686732506368489,521,Cross_Course,Introduction to Information Science,Scores_Rubrics
+1,Ridge,Residual_ML,"{""alpha"": 0.01}",0.14318653477777848,835,Cross_Course,Management information systems,Scores_Rubrics
+2,Ridge,Residual_ML,"{""alpha"": 0.1}",0.14426838556148644,835,Cross_Course,Management information systems,Scores_Rubrics
+3,Ridge,Residual_ML,"{""alpha"": 1.0}",0.14400018112169533,835,Cross_Course,Management information systems,Scores_Rubrics
+4,Ridge,Residual_ML,"{""alpha"": 10.0}",0.1459520462657917,835,Cross_Course,Management information systems,Scores_Rubrics
+5,Ridge,Residual_ML,"{""alpha"": 100.0}",0.14972424939589246,835,Cross_Course,Management information systems,Scores_Rubrics
+1,RandomForest,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15337122254151525,835,Cross_Course,Management information systems,Scores_Rubrics
+2,RandomForest,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.1554111577029863,835,Cross_Course,Management information systems,Scores_Rubrics
+3,RandomForest,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.1537496976327434,835,Cross_Course,Management information systems,Scores_Rubrics
+4,RandomForest,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15317226541251575,835,Cross_Course,Management information systems,Scores_Rubrics
+5,RandomForest,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15639592844744388,835,Cross_Course,Management information systems,Scores_Rubrics
+6,RandomForest,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.15497546788624031,835,Cross_Course,Management information systems,Scores_Rubrics
+7,RandomForest,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15344111641766831,835,Cross_Course,Management information systems,Scores_Rubrics
+8,RandomForest,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15652271090639369,835,Cross_Course,Management information systems,Scores_Rubrics
+9,RandomForest,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.15497240644031612,835,Cross_Course,Management information systems,Scores_Rubrics
+10,RandomForest,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15371357703719501,835,Cross_Course,Management information systems,Scores_Rubrics
+11,RandomForest,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15654145050358065,835,Cross_Course,Management information systems,Scores_Rubrics
+12,RandomForest,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.15497240644031612,835,Cross_Course,Management information systems,Scores_Rubrics
+1,ExtraTrees,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15238133925344999,835,Cross_Course,Management information systems,Scores_Rubrics
+2,ExtraTrees,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15374483035326697,835,Cross_Course,Management information systems,Scores_Rubrics
+3,ExtraTrees,Residual_ML,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.15526527629385256,835,Cross_Course,Management information systems,Scores_Rubrics
+4,ExtraTrees,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15244740209734967,835,Cross_Course,Management information systems,Scores_Rubrics
+5,ExtraTrees,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15425178658073088,835,Cross_Course,Management information systems,Scores_Rubrics
+6,ExtraTrees,Residual_ML,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.15667083315137539,835,Cross_Course,Management information systems,Scores_Rubrics
+7,ExtraTrees,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15233454673507973,835,Cross_Course,Management information systems,Scores_Rubrics
+8,ExtraTrees,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15447127614165629,835,Cross_Course,Management information systems,Scores_Rubrics
+9,ExtraTrees,Residual_ML,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.15678390095732425,835,Cross_Course,Management information systems,Scores_Rubrics
+10,ExtraTrees,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15244479371487668,835,Cross_Course,Management information systems,Scores_Rubrics
+11,ExtraTrees,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15447926570759943,835,Cross_Course,Management information systems,Scores_Rubrics
+12,ExtraTrees,Residual_ML,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.15674753612971423,835,Cross_Course,Management information systems,Scores_Rubrics
+1,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.14886885701090219,835,Cross_Course,Management information systems,Scores_Rubrics
+2,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15039567978116489,835,Cross_Course,Management information systems,Scores_Rubrics
+3,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.15205036194238325,835,Cross_Course,Management information systems,Scores_Rubrics
+4,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15430849728483448,835,Cross_Course,Management information systems,Scores_Rubrics
+5,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.15240159521251928,835,Cross_Course,Management information systems,Scores_Rubrics
+6,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15125492888237813,835,Cross_Course,Management information systems,Scores_Rubrics
+7,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.15383402779868052,835,Cross_Course,Management information systems,Scores_Rubrics
+8,GradientBoosting,Residual_ML,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15259397745323908,835,Cross_Course,Management information systems,Scores_Rubrics
+9,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.15037113741469171,835,Cross_Course,Management information systems,Scores_Rubrics
+10,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15291497526570677,835,Cross_Course,Management information systems,Scores_Rubrics
+11,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.15408048706398722,835,Cross_Course,Management information systems,Scores_Rubrics
+12,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15518020282211864,835,Cross_Course,Management information systems,Scores_Rubrics
+13,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.15617396757257107,835,Cross_Course,Management information systems,Scores_Rubrics
+14,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.1590660438595371,835,Cross_Course,Management information systems,Scores_Rubrics
+15,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.15459897887361948,835,Cross_Course,Management information systems,Scores_Rubrics
+16,GradientBoosting,Residual_ML,"{""learning_rate"": 0.1, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.15591950230524021,835,Cross_Course,Management information systems,Scores_Rubrics

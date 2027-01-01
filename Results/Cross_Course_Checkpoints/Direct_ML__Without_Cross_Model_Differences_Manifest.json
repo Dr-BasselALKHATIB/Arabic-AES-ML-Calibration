@@ -1,0 +1,36 @@
+{
+    "status": "PASS",
+    "evaluation_protocol": "Cross_Course",
+    "strategy": "Direct_ML",
+    "feature_set": "Without_Cross_Model_Differences",
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Zero_Rubric_Ratio",
+        "Full_Rubric_Ratio",
+        "Partial_Rubric_Ratio",
+        "Rubric_Score_Std",
+        "Min_Rubric_Score",
+        "Max_Rubric_Score",
+        "Arithmetic_Error",
+        "ASL_Zero_Rubric_Ratio",
+        "ASL_Full_Rubric_Ratio",
+        "ASL_Partial_Rubric_Ratio",
+        "ASL_Rubric_Score_Std",
+        "ASL_Min_Rubric_Score",
+        "ASL_Max_Rubric_Score",
+        "ASL_Arithmetic_Error",
+        "Potential Mark",
+        "Word_Count",
+        "Character_Count"
+    ],
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "prediction_count": 6780,
+    "outputs": {
+        "predictions": "48272e8d92f51e37bbd9da9a1d57dfc9bcab858f3117f20e51034efd281f995c",
+        "parameters": "48fc63da321c11278f0a6f6ad94396910f43fda940bacf89aea9417db893b7e7",
+        "search": "3e97cb97da17a7069586416ee995661c456a45ed04561985f7c6368ce9c34f7a"
+    }
+}

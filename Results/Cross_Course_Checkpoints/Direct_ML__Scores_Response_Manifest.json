@@ -1,0 +1,24 @@
+{
+    "status": "PASS",
+    "evaluation_protocol": "Cross_Course",
+    "strategy": "Direct_ML",
+    "feature_set": "Scores_Response",
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference",
+        "Potential Mark",
+        "Word_Count",
+        "Character_Count"
+    ],
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "prediction_count": 6780,
+    "outputs": {
+        "predictions": "3da7d3336478c746f4375aba73e85856b8d84b3e31cde4a22aecad39759070b4",
+        "parameters": "f60cd349ef9e83d5eba9bd10d1045924ac0df0420905f51a0c6b2ba59aff93a2",
+        "search": "30bd9e4e6d850aa16c7586adcb648f30150120fee69634a1abbac4b579baf578"
+    }
+}

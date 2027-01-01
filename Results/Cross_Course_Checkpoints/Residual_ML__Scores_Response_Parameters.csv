@@ -1,0 +1,9 @@
+﻿Protocol,Held_Out,Strategy,Feature_Set,Model,Parameters,Inner_MAE,Training_Responses,Testing_Responses,Elapsed_Seconds
+Cross_Course,Introduction to Information Science,Residual_ML,Scores_Response,Ridge,"{""alpha"": 100.0}",0.12879304135575495,521,835,0.11589691300105187
+Cross_Course,Introduction to Information Science,Residual_ML,Scores_Response,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.133905138710426,521,835,17.861241077000159
+Cross_Course,Introduction to Information Science,Residual_ML,Scores_Response,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.12708987007846639,521,835,12.672355140002765
+Cross_Course,Introduction to Information Science,Residual_ML,Scores_Response,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.14261390150631073,521,835,7.9966127320003579
+Cross_Course,Management information systems,Residual_ML,Scores_Response,Ridge,"{""alpha"": 10.0}",0.13664158962730172,835,521,0.1580345420006779
+Cross_Course,Management information systems,Residual_ML,Scores_Response,RandomForest,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13420974340653941,835,521,20.686686555000051
+Cross_Course,Management information systems,Residual_ML,Scores_Response,ExtraTrees,"{""max_depth"": 8, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13575685669555637,835,521,12.980640957997821
+Cross_Course,Management information systems,Residual_ML,Scores_Response,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.13583187417507184,835,521,9.1887549679995573

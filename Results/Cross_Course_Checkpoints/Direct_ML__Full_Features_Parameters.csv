@@ -1,0 +1,9 @@
+﻿Protocol,Held_Out,Strategy,Feature_Set,Model,Parameters,Inner_MAE,Training_Responses,Testing_Responses,Elapsed_Seconds
+Cross_Course,Introduction to Information Science,Direct_ML,Full_Features,Ridge,"{""alpha"": 100.0}",0.14690585172009962,521,835,0.11987050400057342
+Cross_Course,Introduction to Information Science,Direct_ML,Full_Features,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.160794235132145,521,835,18.790675522999663
+Cross_Course,Introduction to Information Science,Direct_ML,Full_Features,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.14014504182661258,521,835,13.617945073998271
+Cross_Course,Introduction to Information Science,Direct_ML,Full_Features,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.16662794934924119,521,835,9.554294266999932
+Cross_Course,Management information systems,Direct_ML,Full_Features,Ridge,"{""alpha"": 10.0}",0.13710490273655329,835,521,0.44975495399921783
+Cross_Course,Management information systems,Direct_ML,Full_Features,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15264911609239856,835,521,22.643736351998086
+Cross_Course,Management information systems,Direct_ML,Full_Features,ExtraTrees,"{""max_depth"": null, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13616279518856483,835,521,15.090422108998609
+Cross_Course,Management information systems,Direct_ML,Full_Features,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.14564799140174436,835,521,13.940607737000391

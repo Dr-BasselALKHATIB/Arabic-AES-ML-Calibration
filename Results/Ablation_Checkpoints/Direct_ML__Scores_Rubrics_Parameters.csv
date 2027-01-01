@@ -1,0 +1,25 @@
+﻿Protocol,Held_Out,Strategy,Feature_Set,Model,Parameters,Inner_MAE,Training_Responses,Testing_Responses,Elapsed_Seconds
+Cross_Question,Q1,Direct_ML,Scores_Rubrics,Ridge,"{""alpha"": 1.0}",0.13960550967836921,1077,279,0.21612970900059736
+Cross_Question,Q1,Direct_ML,Scores_Rubrics,RandomForest,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14495889467532319,1077,279,33.207171938000101
+Cross_Question,Q1,Direct_ML,Scores_Rubrics,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13884879276180381,1077,279,22.589943782000773
+Cross_Question,Q1,Direct_ML,Scores_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.14448667731695028,1077,279,18.123120686999755
+Cross_Question,Q2,Direct_ML,Scores_Rubrics,Ridge,"{""alpha"": 1.0}",0.13236165962378479,1077,279,0.27760376900005213
+Cross_Question,Q2,Direct_ML,Scores_Rubrics,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14469803802051365,1077,279,34.273568288999741
+Cross_Question,Q2,Direct_ML,Scores_Rubrics,ExtraTrees,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.137534511490948,1077,279,22.789200956000059
+Cross_Question,Q2,Direct_ML,Scores_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14251696258625304,1077,279,17.793022256000768
+Cross_Question,Q3,Direct_ML,Scores_Rubrics,Ridge,"{""alpha"": 100.0}",0.13825362964760415,1079,277,0.20088214799943671
+Cross_Question,Q3,Direct_ML,Scores_Rubrics,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.1427719504503813,1079,277,34.229213085998708
+Cross_Question,Q3,Direct_ML,Scores_Rubrics,ExtraTrees,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13928202781801222,1079,277,23.802070616999117
+Cross_Question,Q3,Direct_ML,Scores_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.14308364725349332,1079,277,18.088131709000663
+Cross_Question,Q4,Direct_ML,Scores_Rubrics,Ridge,"{""alpha"": 100.0}",0.14305361234411781,1183,173,0.20213286699981836
+Cross_Question,Q4,Direct_ML,Scores_Rubrics,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14448276971322135,1183,173,34.346524603999569
+Cross_Question,Q4,Direct_ML,Scores_Rubrics,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14518058326773436,1183,173,24.840455297000517
+Cross_Question,Q4,Direct_ML,Scores_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.14732258994379122,1183,173,18.792449100001249
+Cross_Question,Q5,Direct_ML,Scores_Rubrics,Ridge,"{""alpha"": 100.0}",0.13429858051238622,1186,170,0.20628380500056664
+Cross_Question,Q5,Direct_ML,Scores_Rubrics,RandomForest,"{""max_depth"": null, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.1375590886843488,1186,170,34.960434679000173
+Cross_Question,Q5,Direct_ML,Scores_Rubrics,ExtraTrees,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13480157253741931,1186,170,24.62871379599892
+Cross_Question,Q5,Direct_ML,Scores_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.13604714874733881,1186,170,18.855030770000667
+Cross_Question,Q6,Direct_ML,Scores_Rubrics,Ridge,"{""alpha"": 100.0}",0.13658501028879558,1178,178,0.2034000739986368
+Cross_Question,Q6,Direct_ML,Scores_Rubrics,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14020115765200425,1178,178,35.56682719499986
+Cross_Question,Q6,Direct_ML,Scores_Rubrics,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13878006792046516,1178,178,24.202754435000315
+Cross_Question,Q6,Direct_ML,Scores_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.1398418570246556,1178,178,19.470222498999647

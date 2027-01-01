@@ -1,3 +1,4 @@
+
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
@@ -9,13 +10,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 Reproduction_Run/
-**/*Checkpoints/
-**/pip_freeze_full.txt
 **/Original_Source_Code/
 **/RARL_Source_Audit.zip
 *.zip
-# Mixed-source inputs: release only after explicit rights/privacy review.
-**/ACG_Dataset.csv
-**/*_V2_checkpoint.csv
-**/Reconstructed_Features.csv
-**/Feature_Reconstruction_Mismatches.csv

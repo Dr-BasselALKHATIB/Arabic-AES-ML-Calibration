@@ -1,0 +1,35 @@
+{
+    "status": "PASS",
+    "strategy": "Direct_ML",
+    "feature_set": "Without_Cross_Model_Differences",
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Zero_Rubric_Ratio",
+        "Full_Rubric_Ratio",
+        "Partial_Rubric_Ratio",
+        "Rubric_Score_Std",
+        "Min_Rubric_Score",
+        "Max_Rubric_Score",
+        "Arithmetic_Error",
+        "ASL_Zero_Rubric_Ratio",
+        "ASL_Full_Rubric_Ratio",
+        "ASL_Partial_Rubric_Ratio",
+        "ASL_Rubric_Score_Std",
+        "ASL_Min_Rubric_Score",
+        "ASL_Max_Rubric_Score",
+        "ASL_Arithmetic_Error",
+        "Potential Mark",
+        "Word_Count",
+        "Character_Count"
+    ],
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "prediction_count": 6780,
+    "outputs": {
+        "predictions": "274003869e2510514cd61b8c506ed067153e94d7ccad8a0cc344b86262dd3638",
+        "parameters": "a9f1a664a50fec6902e2a9fb18a4ac6b08ee60c9458d728a562f5643a9d2d175",
+        "search": "8aa07804cec60a3eaf9849063ae056f0c1f762618ac85789d529da6ea78de906"
+    }
+}

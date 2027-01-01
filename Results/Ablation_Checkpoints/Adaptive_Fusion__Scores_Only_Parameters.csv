@@ -1,0 +1,25 @@
+﻿Protocol,Held_Out,Strategy,Feature_Set,Model,Parameters,Inner_MAE,Training_Responses,Testing_Responses,Elapsed_Seconds
+Cross_Question,Q1,Adaptive_Fusion,Scores_Only,Ridge,"{""alpha"": 100.0}",0.13959823140408675,1077,279,0.3433532839990221
+Cross_Question,Q1,Adaptive_Fusion,Scores_Only,RandomForest,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.12923106247373117,1077,279,29.50226323500101
+Cross_Question,Q1,Adaptive_Fusion,Scores_Only,ExtraTrees,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13126240434269876,1077,279,23.818723147000128
+Cross_Question,Q1,Adaptive_Fusion,Scores_Only,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13600822471937907,1077,279,12.73256457000025
+Cross_Question,Q2,Adaptive_Fusion,Scores_Only,Ridge,"{""alpha"": 100.0}",0.1494377315936819,1077,279,0.24938483799996902
+Cross_Question,Q2,Adaptive_Fusion,Scores_Only,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13729363917801868,1077,279,29.383715209000002
+Cross_Question,Q2,Adaptive_Fusion,Scores_Only,ExtraTrees,"{""max_depth"": 5, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13788773206562044,1077,279,22.823758844000622
+Cross_Question,Q2,Adaptive_Fusion,Scores_Only,GradientBoosting,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13512245991364338,1077,279,12.77057726899875
+Cross_Question,Q3,Adaptive_Fusion,Scores_Only,Ridge,"{""alpha"": 100.0}",0.13655908180878287,1079,277,0.25225711500024772
+Cross_Question,Q3,Adaptive_Fusion,Scores_Only,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13481843375431218,1079,277,29.847048731000541
+Cross_Question,Q3,Adaptive_Fusion,Scores_Only,ExtraTrees,"{""max_depth"": 5, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13437674302539965,1079,277,22.384526059999189
+Cross_Question,Q3,Adaptive_Fusion,Scores_Only,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13526296885946879,1079,277,12.788640773000225
+Cross_Question,Q4,Adaptive_Fusion,Scores_Only,Ridge,"{""alpha"": 100.0}",0.1422079580070022,1183,173,0.24134322499958216
+Cross_Question,Q4,Adaptive_Fusion,Scores_Only,RandomForest,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13877970499378478,1183,173,29.795435256000928
+Cross_Question,Q4,Adaptive_Fusion,Scores_Only,ExtraTrees,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13937467923123117,1183,173,23.558287519999794
+Cross_Question,Q4,Adaptive_Fusion,Scores_Only,GradientBoosting,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.14005165283538143,1183,173,11.949849931999779
+Cross_Question,Q5,Adaptive_Fusion,Scores_Only,Ridge,"{""alpha"": 100.0}",0.13759811164279026,1186,170,0.37459614099861938
+Cross_Question,Q5,Adaptive_Fusion,Scores_Only,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13494136742316648,1186,170,29.897945773000174
+Cross_Question,Q5,Adaptive_Fusion,Scores_Only,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13525152096308735,1186,170,24.00631976799923
+Cross_Question,Q5,Adaptive_Fusion,Scores_Only,GradientBoosting,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13528883477672196,1186,170,13.02255391899962
+Cross_Question,Q6,Adaptive_Fusion,Scores_Only,Ridge,"{""alpha"": 100.0}",0.14964266069826276,1178,178,0.27336003400159825
+Cross_Question,Q6,Adaptive_Fusion,Scores_Only,RandomForest,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14890928357285671,1178,178,29.827836525999373
+Cross_Question,Q6,Adaptive_Fusion,Scores_Only,ExtraTrees,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14435698981055275,1178,178,22.964432024000416
+Cross_Question,Q6,Adaptive_Fusion,Scores_Only,GradientBoosting,"{""learning_rate"": 0.1, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.146454765585498,1178,178,13.348875947998749

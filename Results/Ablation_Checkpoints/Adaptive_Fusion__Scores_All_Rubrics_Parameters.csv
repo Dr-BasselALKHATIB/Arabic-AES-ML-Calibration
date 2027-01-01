@@ -1,0 +1,25 @@
+﻿Protocol,Held_Out,Strategy,Feature_Set,Model,Parameters,Inner_MAE,Training_Responses,Testing_Responses,Elapsed_Seconds
+Cross_Question,Q1,Adaptive_Fusion,Scores_All_Rubrics,Ridge,"{""alpha"": 100.0}",0.13698391530398454,1077,279,0.57434378100151662
+Cross_Question,Q1,Adaptive_Fusion,Scores_All_Rubrics,RandomForest,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.12973891827420692,1077,279,34.437937971999418
+Cross_Question,Q1,Adaptive_Fusion,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.12956366504986475,1077,279,26.727788731001056
+Cross_Question,Q1,Adaptive_Fusion,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13393189457631685,1077,279,19.516268137000225
+Cross_Question,Q2,Adaptive_Fusion,Scores_All_Rubrics,Ridge,"{""alpha"": 100.0}",0.1438832260939876,1077,279,0.3589472339990607
+Cross_Question,Q2,Adaptive_Fusion,Scores_All_Rubrics,RandomForest,"{""max_depth"": 5, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13945902761107495,1077,279,34.46848307000073
+Cross_Question,Q2,Adaptive_Fusion,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 5, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13561157112307332,1077,279,27.815147340999829
+Cross_Question,Q2,Adaptive_Fusion,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13697726225818535,1077,279,19.587026450000849
+Cross_Question,Q3,Adaptive_Fusion,Scores_All_Rubrics,Ridge,"{""alpha"": 10.0}",0.13365773591062474,1079,277,0.40510706400164054
+Cross_Question,Q3,Adaptive_Fusion,Scores_All_Rubrics,RandomForest,"{""max_depth"": 5, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13487305945409414,1079,277,35.064100773999598
+Cross_Question,Q3,Adaptive_Fusion,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 5, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13386589200922788,1079,277,27.743942414999765
+Cross_Question,Q3,Adaptive_Fusion,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 100}",0.13411282167243443,1079,277,20.634033368000019
+Cross_Question,Q4,Adaptive_Fusion,Scores_All_Rubrics,Ridge,"{""alpha"": 100.0}",0.1401655159454952,1183,173,0.99159181899995019
+Cross_Question,Q4,Adaptive_Fusion,Scores_All_Rubrics,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14087246775642914,1183,173,35.826818650999485
+Cross_Question,Q4,Adaptive_Fusion,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13953021281097536,1183,173,28.389428013000725
+Cross_Question,Q4,Adaptive_Fusion,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13919687291577343,1183,173,20.372412587999861
+Cross_Question,Q5,Adaptive_Fusion,Scores_All_Rubrics,Ridge,"{""alpha"": 10.0}",0.1346789866974363,1186,170,0.36970582299909438
+Cross_Question,Q5,Adaptive_Fusion,Scores_All_Rubrics,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.1345340995214642,1186,170,35.311007403999611
+Cross_Question,Q5,Adaptive_Fusion,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": null, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13370209820201395,1186,170,28.53169542499927
+Cross_Question,Q5,Adaptive_Fusion,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13366151135628818,1186,170,21.175241953000295
+Cross_Question,Q6,Adaptive_Fusion,Scores_All_Rubrics,Ridge,"{""alpha"": 10.0}",0.14421186016197068,1178,178,0.89417346699883637
+Cross_Question,Q6,Adaptive_Fusion,Scores_All_Rubrics,RandomForest,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14631542213971169,1178,178,36.736136567000358
+Cross_Question,Q6,Adaptive_Fusion,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14494852872238789,1178,178,29.04466178399889
+Cross_Question,Q6,Adaptive_Fusion,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.14384108907424686,1178,178,21.092986637000649

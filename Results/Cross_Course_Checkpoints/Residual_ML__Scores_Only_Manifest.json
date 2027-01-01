@@ -1,0 +1,21 @@
+{
+    "status": "PASS",
+    "evaluation_protocol": "Cross_Course",
+    "strategy": "Residual_ML",
+    "feature_set": "Scores_Only",
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference"
+    ],
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "prediction_count": 6780,
+    "outputs": {
+        "predictions": "d52cd9d37378d99d67dc3383255045ae0ae03e0d64d4b5dcf011b942030f0cef",
+        "parameters": "736117b6b9cc7f9b5344723cea8a83deeb47a385dcc1cd72c2e4e01f2ae7b66a",
+        "search": "a5747bef972af7fff1dc72639efb794861c0d3e606a689a5f22fcf51a53b275d"
+    }
+}

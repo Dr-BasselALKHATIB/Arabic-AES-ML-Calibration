@@ -1,0 +1,20 @@
+{
+    "status": "PASS",
+    "strategy": "Residual_ML",
+    "feature_set": "Scores_Only",
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference"
+    ],
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "prediction_count": 6780,
+    "outputs": {
+        "predictions": "ad9ca22665afb016fe68d3f832a9df2e78c760426d9e26e2283d4d22111920a3",
+        "parameters": "4181aca7b83615cb15077e3f205038f0d50b7c1e198636bcbba3f428de90731c",
+        "search": "ea64a1c68cde141b2a70695998117f90c09f33fb8ea78deadb815afb7448682f"
+    }
+}

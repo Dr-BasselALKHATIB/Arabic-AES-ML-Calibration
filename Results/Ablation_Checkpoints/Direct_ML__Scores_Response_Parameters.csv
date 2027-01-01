@@ -1,0 +1,25 @@
+﻿Protocol,Held_Out,Strategy,Feature_Set,Model,Parameters,Inner_MAE,Training_Responses,Testing_Responses,Elapsed_Seconds
+Cross_Question,Q1,Direct_ML,Scores_Response,Ridge,"{""alpha"": 10.0}",0.13591222817034168,1077,279,0.19604013099979056
+Cross_Question,Q1,Direct_ML,Scores_Response,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.1458081782275687,1077,279,35.553090798999619
+Cross_Question,Q1,Direct_ML,Scores_Response,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13241984592942613,1077,279,21.749496333999559
+Cross_Question,Q1,Direct_ML,Scores_Response,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.14189225299356739,1077,279,21.49019249399953
+Cross_Question,Q2,Direct_ML,Scores_Response,Ridge,"{""alpha"": 10.0}",0.13333899196879573,1077,279,0.19777211099972192
+Cross_Question,Q2,Direct_ML,Scores_Response,RandomForest,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14825924473666571,1077,279,35.584665277999193
+Cross_Question,Q2,Direct_ML,Scores_Response,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13631053442585675,1077,279,22.417720737000309
+Cross_Question,Q2,Direct_ML,Scores_Response,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.14523039983550382,1077,279,20.849938303999807
+Cross_Question,Q3,Direct_ML,Scores_Response,Ridge,"{""alpha"": 10.0}",0.12773903380859494,1079,277,0.19644375099960598
+Cross_Question,Q3,Direct_ML,Scores_Response,RandomForest,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.1562699618498318,1079,277,35.396028965999903
+Cross_Question,Q3,Direct_ML,Scores_Response,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14235179063896258,1079,277,22.849257140999725
+Cross_Question,Q3,Direct_ML,Scores_Response,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15107697020393979,1079,277,20.289846597000178
+Cross_Question,Q4,Direct_ML,Scores_Response,Ridge,"{""alpha"": 0.01}",0.13798246223001909,1183,173,0.20410871900003258
+Cross_Question,Q4,Direct_ML,Scores_Response,RandomForest,"{""max_depth"": null, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13895062653738718,1183,173,35.808970170000066
+Cross_Question,Q4,Direct_ML,Scores_Response,ExtraTrees,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13819829393907987,1183,173,23.425109843999962
+Cross_Question,Q4,Direct_ML,Scores_Response,GradientBoosting,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13482967171457935,1183,173,20.533808119000241
+Cross_Question,Q5,Direct_ML,Scores_Response,Ridge,"{""alpha"": 100.0}",0.13463446070802385,1186,170,0.18375159800052643
+Cross_Question,Q5,Direct_ML,Scores_Response,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13529422197686009,1186,170,36.908351096999468
+Cross_Question,Q5,Direct_ML,Scores_Response,ExtraTrees,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13408134015968526,1186,170,22.608271764999699
+Cross_Question,Q5,Direct_ML,Scores_Response,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13799787070839115,1186,170,20.88882234599987
+Cross_Question,Q6,Direct_ML,Scores_Response,Ridge,"{""alpha"": 100.0}",0.13600863804947438,1178,178,0.18561061299988069
+Cross_Question,Q6,Direct_ML,Scores_Response,RandomForest,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14580316399685403,1178,178,38.335417313000107
+Cross_Question,Q6,Direct_ML,Scores_Response,ExtraTrees,"{""max_depth"": 8, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13528471503007558,1178,178,21.894278550999843
+Cross_Question,Q6,Direct_ML,Scores_Response,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13822092588556942,1178,178,22.817290568000317

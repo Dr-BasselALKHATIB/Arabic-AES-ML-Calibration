@@ -1,0 +1,21 @@
+{
+    "status": "PASS",
+    "evaluation_protocol": "Cross_Course",
+    "strategy": "Adaptive_Fusion",
+    "feature_set": "Scores_Only",
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference"
+    ],
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "prediction_count": 6780,
+    "outputs": {
+        "predictions": "c521528b5694283eb01302578374965b60762b4aed6b2320a7d4d553e1c32c58",
+        "parameters": "52b0c1369e91d1e1de10672fb7650a075230f460dc512018dc42e6b24a405e4e",
+        "search": "ba7ebdbf906a0c8a6772ff3847031dfe8eff901b1e615cd45d031b1af0fade89"
+    }
+}

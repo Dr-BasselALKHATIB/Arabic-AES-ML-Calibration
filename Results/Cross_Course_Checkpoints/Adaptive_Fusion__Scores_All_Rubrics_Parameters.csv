@@ -1,0 +1,9 @@
+﻿Protocol,Held_Out,Strategy,Feature_Set,Model,Parameters,Inner_MAE,Training_Responses,Testing_Responses,Elapsed_Seconds
+Cross_Course,Introduction to Information Science,Adaptive_Fusion,Scores_All_Rubrics,Ridge,"{""alpha"": 0.01}",0.11910562201270364,521,835,0.2381565080031578
+Cross_Course,Introduction to Information Science,Adaptive_Fusion,Scores_All_Rubrics,RandomForest,"{""max_depth"": 8, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.11435592519660935,521,835,17.419971841998631
+Cross_Course,Introduction to Information Science,Adaptive_Fusion,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.11420028025779808,521,835,13.697935528998642
+Cross_Course,Introduction to Information Science,Adaptive_Fusion,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.11549344365140977,521,835,7.3365864990009868
+Cross_Course,Management information systems,Adaptive_Fusion,Scores_All_Rubrics,Ridge,"{""alpha"": 100.0}",0.1450048365037622,835,521,0.17410785199899692
+Cross_Course,Management information systems,Adaptive_Fusion,Scores_All_Rubrics,RandomForest,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.14662513629684579,835,521,18.510945393001748
+Cross_Course,Management information systems,Adaptive_Fusion,Scores_All_Rubrics,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.14475394444074094,835,521,14.958924532998935
+Cross_Course,Management information systems,Adaptive_Fusion,Scores_All_Rubrics,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.14603092898830419,835,521,10.449214276999555
