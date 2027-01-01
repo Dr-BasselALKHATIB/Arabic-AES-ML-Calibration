@@ -1,0 +1,19 @@
+﻿Filename,Title
+Table_01_Dataset_Characteristics.csv,Dataset Characteristics
+Table_02_Human_Human_Agreement.csv,Human–Human Grading Agreement
+Table_03_Baseline_Grading_Performance.csv,Baseline Grading Performance
+Table_04_Cross_Question_Calibration.csv,Cross-Question Calibration Performance
+Table_05_Direct_ML_Performance.csv,Direct ML Performance
+Table_06_Residual_ML_Performance.csv,Residual ML Performance
+Table_07_Adaptive_Fusion_Performance.csv,Adaptive Fusion Performance
+Table_08_Learning_Strategy_Comparison.csv,Comparison of Learning Strategies
+Table_09_Feature_Ablation.csv,Feature Ablation Results
+Table_10_Feature_Contributions.csv,Incremental Feature Contributions
+Table_11_Cross_Course_Generalization.csv,Cross-Course Generalization
+Table_12_Generalization_Comparison.csv,Cross-Question vs. Cross-Course Performance
+Table_13_Planned_Statistical_Comparisons.csv,Primary and Secondary Statistical Comparisons
+Table_14_Pairwise_Strategy_Comparisons.csv,Pairwise Strategy Comparisons
+Table_15_Feature_Contribution_Statistics.csv,Statistical Analysis of Feature Contributions
+Table_16_Question_Level_Performance.csv,Question-Level Performance
+Table_17_Cross_Course_Descriptive.csv,Cross-Course Descriptive Results
+Table_18_Algorithm_Selection.csv,Nested Algorithm Selection

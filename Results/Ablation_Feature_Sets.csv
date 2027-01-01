@@ -1,0 +1,9 @@
+﻿Feature_Set,Feature_Count,Canonical_Set,Reused
+Scores_Only,5,Scores_Only,False
+Scores_Response,8,Scores_Response,False
+Scores_Rubrics,19,Scores_Rubrics,False
+Scores_All_Rubrics,25,Scores_All_Rubrics,False
+Full_Features,28,Full_Features,False
+Without_Rubrics,8,Scores_Response,True
+Without_Response,25,Scores_All_Rubrics,True
+Without_Cross_Model_Differences,20,Without_Cross_Model_Differences,False

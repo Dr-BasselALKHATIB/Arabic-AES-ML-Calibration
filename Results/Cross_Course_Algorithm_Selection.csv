@@ -1,0 +1,37 @@
+﻿Strategy,Feature_Set,Held_Out,Selected_Algorithm
+Adaptive_Fusion,Full_Features,Introduction to Information Science,ExtraTrees
+Adaptive_Fusion,Full_Features,Management information systems,ExtraTrees
+Adaptive_Fusion,Scores_All_Rubrics,Introduction to Information Science,ExtraTrees
+Adaptive_Fusion,Scores_All_Rubrics,Management information systems,ExtraTrees
+Adaptive_Fusion,Scores_Only,Introduction to Information Science,ExtraTrees
+Adaptive_Fusion,Scores_Only,Management information systems,Ridge
+Adaptive_Fusion,Scores_Response,Introduction to Information Science,ExtraTrees
+Adaptive_Fusion,Scores_Response,Management information systems,ExtraTrees
+Adaptive_Fusion,Scores_Rubrics,Introduction to Information Science,GradientBoosting
+Adaptive_Fusion,Scores_Rubrics,Management information systems,ExtraTrees
+Adaptive_Fusion,Without_Cross_Model_Differences,Introduction to Information Science,Ridge
+Adaptive_Fusion,Without_Cross_Model_Differences,Management information systems,ExtraTrees
+Direct_ML,Full_Features,Introduction to Information Science,ExtraTrees
+Direct_ML,Full_Features,Management information systems,ExtraTrees
+Direct_ML,Scores_All_Rubrics,Introduction to Information Science,RandomForest
+Direct_ML,Scores_All_Rubrics,Management information systems,Ridge
+Direct_ML,Scores_Only,Introduction to Information Science,Ridge
+Direct_ML,Scores_Only,Management information systems,Ridge
+Direct_ML,Scores_Response,Introduction to Information Science,Ridge
+Direct_ML,Scores_Response,Management information systems,Ridge
+Direct_ML,Scores_Rubrics,Introduction to Information Science,RandomForest
+Direct_ML,Scores_Rubrics,Management information systems,Ridge
+Direct_ML,Without_Cross_Model_Differences,Introduction to Information Science,ExtraTrees
+Direct_ML,Without_Cross_Model_Differences,Management information systems,ExtraTrees
+Residual_ML,Full_Features,Introduction to Information Science,ExtraTrees
+Residual_ML,Full_Features,Management information systems,GradientBoosting
+Residual_ML,Scores_All_Rubrics,Introduction to Information Science,RandomForest
+Residual_ML,Scores_All_Rubrics,Management information systems,Ridge
+Residual_ML,Scores_Only,Introduction to Information Science,Ridge
+Residual_ML,Scores_Only,Management information systems,Ridge
+Residual_ML,Scores_Response,Introduction to Information Science,ExtraTrees
+Residual_ML,Scores_Response,Management information systems,RandomForest
+Residual_ML,Scores_Rubrics,Introduction to Information Science,RandomForest
+Residual_ML,Scores_Rubrics,Management information systems,Ridge
+Residual_ML,Without_Cross_Model_Differences,Introduction to Information Science,ExtraTrees
+Residual_ML,Without_Cross_Model_Differences,Management information systems,GradientBoosting

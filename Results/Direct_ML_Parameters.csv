@@ -1,0 +1,25 @@
+﻿Protocol,Held_Out,Strategy,Feature_Set,Model,Parameters,Inner_MAE,Training_Responses,Testing_Responses,Elapsed_Seconds
+Cross_Question,Q1,Direct_ML,Full_Features,Ridge,"{""alpha"": 1.0}",0.13648594905993894,1077,279,0.73860403100025
+Cross_Question,Q1,Direct_ML,Full_Features,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14590238085102136,1077,279,49.26912533399991
+Cross_Question,Q1,Direct_ML,Full_Features,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14060775244886214,1077,279,27.54433481399974
+Cross_Question,Q1,Direct_ML,Full_Features,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.14348101140296593,1077,279,29.254296919999888
+Cross_Question,Q2,Direct_ML,Full_Features,Ridge,"{""alpha"": 10.0}",0.13424307940981445,1077,279,0.2954218039999432
+Cross_Question,Q2,Direct_ML,Full_Features,RandomForest,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.1479504026367374,1077,279,43.66398236300029
+Cross_Question,Q2,Direct_ML,Full_Features,ExtraTrees,"{""max_depth"": 3, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.13931199879778702,1077,279,26.095507294000072
+Cross_Question,Q2,Direct_ML,Full_Features,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.14241876355440145,1077,279,29.227588856999773
+Cross_Question,Q3,Direct_ML,Full_Features,Ridge,"{""alpha"": 100.0}",0.1310353405339219,1079,277,0.27208851200020945
+Cross_Question,Q3,Direct_ML,Full_Features,RandomForest,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.15707978271008882,1079,277,44.13197630400009
+Cross_Question,Q3,Direct_ML,Full_Features,ExtraTrees,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14419988382194204,1079,277,28.20484027800012
+Cross_Question,Q3,Direct_ML,Full_Features,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.15449399563054336,1079,277,30.18306242000017
+Cross_Question,Q4,Direct_ML,Full_Features,Ridge,"{""alpha"": 10.0}",0.14197856981573065,1183,173,0.2744722689999435
+Cross_Question,Q4,Direct_ML,Full_Features,RandomForest,"{""max_depth"": null, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.14006838467580432,1183,173,45.65482469299968
+Cross_Question,Q4,Direct_ML,Full_Features,ExtraTrees,"{""max_depth"": 8, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.1430116599179535,1183,173,29.33301369099945
+Cross_Question,Q4,Direct_ML,Full_Features,GradientBoosting,"{""learning_rate"": 0.1, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13615213901537462,1183,173,31.556324840999878
+Cross_Question,Q5,Direct_ML,Full_Features,Ridge,"{""alpha"": 100.0}",0.1339610353896814,1186,170,0.2833639979999134
+Cross_Question,Q5,Direct_ML,Full_Features,RandomForest,"{""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.13597281436448108,1186,170,45.71024272700015
+Cross_Question,Q5,Direct_ML,Full_Features,ExtraTrees,"{""max_depth"": null, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13403102674822687,1186,170,29.24265962500067
+Cross_Question,Q5,Direct_ML,Full_Features,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""min_samples_leaf"": 10, ""n_estimators"": 100}",0.13750006384341953,1186,170,31.728641152999444
+Cross_Question,Q6,Direct_ML,Full_Features,Ridge,"{""alpha"": 100.0}",0.13192068711773153,1178,178,0.2809246670003631
+Cross_Question,Q6,Direct_ML,Full_Features,RandomForest,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.14683179552180226,1178,178,46.49623924699972
+Cross_Question,Q6,Direct_ML,Full_Features,ExtraTrees,"{""max_depth"": 5, ""min_samples_leaf"": 20, ""n_estimators"": 200}",0.13744226720055552,1178,178,28.826520449000782
+Cross_Question,Q6,Direct_ML,Full_Features,GradientBoosting,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""n_estimators"": 200}",0.14061311936325874,1178,178,32.85155163000036

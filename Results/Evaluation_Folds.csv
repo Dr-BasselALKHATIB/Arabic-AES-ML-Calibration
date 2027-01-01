@@ -1,0 +1,9 @@
+Protocol,Held_Out,Training_Responses,Testing_Responses,Purged_Training_Responses
+Cross_Question,Q1,1077,279,0
+Cross_Question,Q2,1077,279,0
+Cross_Question,Q3,1079,277,0
+Cross_Question,Q4,1183,173,0
+Cross_Question,Q5,1186,170,0
+Cross_Question,Q6,1178,178,0
+Cross_Course,Introduction to Information Science,521,835,0
+Cross_Course,Management information systems,835,521,0

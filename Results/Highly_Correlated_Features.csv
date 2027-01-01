@@ -1,0 +1,5 @@
+Feature_A,Feature_B,Correlation
+Qwen_Score,Max_Rubric_Score,0.9692779771870775
+ASL_Score,ASL_Zero_Rubric_Ratio,-0.9656255311905099
+ASL_Score,ASL_Full_Rubric_Ratio,0.9634354641896794
+Word_Count,Character_Count,0.9910809626960349

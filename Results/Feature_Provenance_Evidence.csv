@@ -1,0 +1,64 @@
+﻿Cell,Line,Keywords,Source_Context
+5,6,"Qwen_Score, ASL_Score","df=pd.read_csv(INPUT/'ACG_Dataset.csv')
+f1=config['Stage_1_Features']; f2=config['Stage_2_Features']
+assert len(df)==1356 and df.Response_ID.is_unique
+assert len(f1)==10 and len(f2)==27
+assert np.isfinite(df[f2].to_numpy(dtype=float)).all()
+for c in ['Human_A','Human_B','Human_Mean','Qwen_Score','ASL_Score','Ensemble_Score']:
+    assert df[c].between(0,1).all(),c
+np.testing.assert_allclose(df.Human_Mean,(df.Human_A+df.Human_B)/2)
+np.testing.assert_allclose(df.Ensemble_Score,(df.Qwen_Score+df.ASL_Score)/2)
+assert df.Group_Key.notna().all()
+df['Class_Group']=df.Course_Name.astype(str)+'|'+df.Group_ID.astype(str)"
+5,9,"Qwen_Score, ASL_Score","assert len(f1)==10 and len(f2)==27
+assert np.isfinite(df[f2].to_numpy(dtype=float)).all()
+for c in ['Human_A','Human_B','Human_Mean','Qwen_Score','ASL_Score','Ensemble_Score']:
+    assert df[c].between(0,1).all(),c
+np.testing.assert_allclose(df.Human_Mean,(df.Human_A+df.Human_B)/2)
+np.testing.assert_allclose(df.Ensemble_Score,(df.Qwen_Score+df.ASL_Score)/2)
+assert df.Group_Key.notna().all()
+df['Class_Group']=df.Course_Name.astype(str)+'|'+df.Group_ID.astype(str)
+print('Features:',f1,f2)
+print('Duplicate groups crossing questions:',(df.groupby('Group_Key').Question_ID.nunique()>1).sum())
+print('Duplicate groups crossing historical splits:',(df.groupby('Group_Key').Split.nunique()>1).sum())"
+11,3,Qwen_Score,"def targets(d,tol):
+    d=d.copy()
+    for prefix,col in [('Qwen','Qwen_Score'),('Ensemble','Ensemble_Score')]:
+        d['ACG_'+prefix+'_Absolute_Error']=abs(d[col]-d.Human_Mean)
+        d['ACG_'+prefix+'_Risk']=(np.maximum.reduce([d.Human_Lower-d[col],d[col]-d.Human_Upper,np.zeros(len(d))])>tol+1e-12).astype(int)
+    d['ACG_Accuracy_Gain']=d.ACG_Qwen_Absolute_Error-d.ACG_Ensemble_Absolute_Error
+    return d
+specs={"
+11,28,Qwen_Score,"
+def purge(tr,held):
+    return tr[~tr.Group_Key.isin(held.Group_Key)]
+def grid(p): return np.unique(np.r_[-1,np.quantile(p,np.linspace(0,1,21)),2])
+def select(d,pv,budgets):
+    best={}; q=d.Qwen_Score.to_numpy(); e=d.Ensemble_Score.to_numpy(); h=d.Human_Mean.to_numpy(); qr=d.ACG_Qwen_Risk.to_numpy(); er=d.ACG_Ensemble_Risk.to_numpy(); n=len(d)
+    for first in list(specs)[:3]:
+        for second in list(specs)[3:]:
+            for t1 in grid(pv[first]):
+                inv=pv[first]>=t1; calls=int(inv.sum()); score=np.where(inv,e,q); risk=np.where(inv,er,qr); err=abs(score-h)
+                for t2 in grid(pv[second]):"
+11,54,Qwen_Score,"        assert all(np.isfinite(p).all() for p in pv.values())
+        selected=select(tr,pv,budgets)
+        mods={name:fit(name,tr) for name in specs}; hp={name:predict(name,m,held) for name,m in mods.items()}
+        n=len(held); zero=np.zeros(n,bool); one=~zero
+        def emit(method,inv,ref):
+            a=held[['Response_ID','Question_ID','Group_Key','Class_Group','Gender','Human_Mean','Human_Lower','Human_Upper','Qwen_Time_Seconds','ASL_Time_Seconds']].copy(); a['Fold']=label; a['Method']=method; a['Invoked']=inv; a['Referred']=ref; a['Score']=np.where(inv,held.Ensemble_Score,held.Qwen_Score); a['Risk']=np.where(inv,held.ACG_Ensemble_Risk,held.ACG_Qwen_Risk); a['Error']=a.Score-a.Human_Mean; outputs.append(a)
+        emit('Qwen',zero,zero); emit('Static',one,zero)
+        for name,key in selected.items():
+            _,_,_,_,first,second,t1,t2=key; inv=hp[first]>=t1; ref=inv & (hp[second]>=t2); nr=int(ref.sum())
+            configs.append(dict(Fold=label,Profile=name,Tolerance=tol,Training=len(tr),Test=n,Stage1=first,Stage2=second,T1=t1,T2=t2,InnerRisk=key[0],InnerMAE=key[1]))
+            emit(name,inv,ref); emit(name+'_NoReferral',inv,zero)"
+24,265,ASL_Score,"        a.Response_ID.isin(d.Response_ID)
+    ].copy()
+
+    s = (
+        d.set_index('Response_ID')
+        .loc[x.Response_ID, 'ASL_Score']
+        .to_numpy()
+    )
+
+    x['Score'] = s
+"

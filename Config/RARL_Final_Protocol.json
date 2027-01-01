@@ -1,0 +1,395 @@
+{
+    "adaptive_fusion": {
+        "equal_score_policy": "Exclude equal-score rows from weight training",
+        "target": "Clipped oracle fusion weight",
+        "training_weights": "Absolute Qwen-ASL score difference",
+        "weight_range": [
+            0.0,
+            1.0
+        ]
+    },
+    "baseline_methods": [
+        "Qwen_Only",
+        "ASL_Only",
+        "Static_Ensemble",
+        "Global_Weighted_Fusion",
+        "Linear_Calibration",
+        "Mean_Residual_Correction",
+        "Median_Residual_Correction"
+    ],
+    "compute": {
+        "device": "CPU",
+        "gpu_required": false,
+        "new_llm_calls": 0
+    },
+    "cross_course_texts": 0,
+    "cross_question_texts": 0,
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "derived_feature_checks": {
+        "Full_Rubric_Ratio": true,
+        "Max_Rubric_Score": true,
+        "Min_Rubric_Score": true,
+        "Partial_Rubric_Ratio": true,
+        "Rubric_Score_Std": true,
+        "Signed_Model_Difference": true,
+        "Zero_Rubric_Ratio": true
+    },
+    "feature_selection": "Training folds only",
+    "feature_sets": {
+        "Full_Features": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Ensemble_Score",
+            "Zero_Rubric_Ratio",
+            "Full_Rubric_Ratio",
+            "Partial_Rubric_Ratio",
+            "Rubric_Score_Std",
+            "Min_Rubric_Score",
+            "Max_Rubric_Score",
+            "Arithmetic_Error",
+            "ASL_Zero_Rubric_Ratio",
+            "ASL_Full_Rubric_Ratio",
+            "ASL_Partial_Rubric_Ratio",
+            "ASL_Rubric_Score_Std",
+            "ASL_Min_Rubric_Score",
+            "ASL_Max_Rubric_Score",
+            "ASL_Arithmetic_Error",
+            "Model_Score_Disagreement",
+            "Model_Score_Signed_Difference",
+            "Model_Difference_Zero_Rubric_Ratio",
+            "Model_Difference_Full_Rubric_Ratio",
+            "Model_Difference_Partial_Rubric_Ratio",
+            "Model_Difference_Rubric_Score_Std",
+            "Model_Difference_Min_Rubric_Score",
+            "Model_Difference_Max_Rubric_Score",
+            "Potential Mark",
+            "Word_Count",
+            "Character_Count"
+        ],
+        "Scores_All_Rubrics": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Ensemble_Score",
+            "Model_Score_Disagreement",
+            "Model_Score_Signed_Difference",
+            "Zero_Rubric_Ratio",
+            "Full_Rubric_Ratio",
+            "Partial_Rubric_Ratio",
+            "Rubric_Score_Std",
+            "Min_Rubric_Score",
+            "Max_Rubric_Score",
+            "Arithmetic_Error",
+            "ASL_Zero_Rubric_Ratio",
+            "ASL_Full_Rubric_Ratio",
+            "ASL_Partial_Rubric_Ratio",
+            "ASL_Rubric_Score_Std",
+            "ASL_Min_Rubric_Score",
+            "ASL_Max_Rubric_Score",
+            "ASL_Arithmetic_Error",
+            "Model_Difference_Zero_Rubric_Ratio",
+            "Model_Difference_Full_Rubric_Ratio",
+            "Model_Difference_Partial_Rubric_Ratio",
+            "Model_Difference_Rubric_Score_Std",
+            "Model_Difference_Min_Rubric_Score",
+            "Model_Difference_Max_Rubric_Score"
+        ],
+        "Scores_Only": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Ensemble_Score",
+            "Model_Score_Disagreement",
+            "Model_Score_Signed_Difference"
+        ],
+        "Scores_Response": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Ensemble_Score",
+            "Model_Score_Disagreement",
+            "Model_Score_Signed_Difference",
+            "Potential Mark",
+            "Word_Count",
+            "Character_Count"
+        ],
+        "Scores_Rubrics": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Ensemble_Score",
+            "Model_Score_Disagreement",
+            "Model_Score_Signed_Difference",
+            "Zero_Rubric_Ratio",
+            "Full_Rubric_Ratio",
+            "Partial_Rubric_Ratio",
+            "Rubric_Score_Std",
+            "Min_Rubric_Score",
+            "Max_Rubric_Score",
+            "Arithmetic_Error",
+            "ASL_Zero_Rubric_Ratio",
+            "ASL_Full_Rubric_Ratio",
+            "ASL_Partial_Rubric_Ratio",
+            "ASL_Rubric_Score_Std",
+            "ASL_Min_Rubric_Score",
+            "ASL_Max_Rubric_Score",
+            "ASL_Arithmetic_Error"
+        ],
+        "Without_Cross_Model_Differences": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Ensemble_Score",
+            "Zero_Rubric_Ratio",
+            "Full_Rubric_Ratio",
+            "Partial_Rubric_Ratio",
+            "Rubric_Score_Std",
+            "Min_Rubric_Score",
+            "Max_Rubric_Score",
+            "Arithmetic_Error",
+            "ASL_Zero_Rubric_Ratio",
+            "ASL_Full_Rubric_Ratio",
+            "ASL_Partial_Rubric_Ratio",
+            "ASL_Rubric_Score_Std",
+            "ASL_Min_Rubric_Score",
+            "ASL_Max_Rubric_Score",
+            "ASL_Arithmetic_Error",
+            "Potential Mark",
+            "Word_Count",
+            "Character_Count"
+        ],
+        "Without_Response": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Ensemble_Score",
+            "Zero_Rubric_Ratio",
+            "Full_Rubric_Ratio",
+            "Partial_Rubric_Ratio",
+            "Rubric_Score_Std",
+            "Min_Rubric_Score",
+            "Max_Rubric_Score",
+            "Arithmetic_Error",
+            "ASL_Zero_Rubric_Ratio",
+            "ASL_Full_Rubric_Ratio",
+            "ASL_Partial_Rubric_Ratio",
+            "ASL_Rubric_Score_Std",
+            "ASL_Min_Rubric_Score",
+            "ASL_Max_Rubric_Score",
+            "ASL_Arithmetic_Error",
+            "Model_Score_Disagreement",
+            "Model_Score_Signed_Difference",
+            "Model_Difference_Zero_Rubric_Ratio",
+            "Model_Difference_Full_Rubric_Ratio",
+            "Model_Difference_Partial_Rubric_Ratio",
+            "Model_Difference_Rubric_Score_Std",
+            "Model_Difference_Min_Rubric_Score",
+            "Model_Difference_Max_Rubric_Score"
+        ],
+        "Without_Rubrics": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Ensemble_Score",
+            "Model_Score_Disagreement",
+            "Model_Score_Signed_Difference",
+            "Potential Mark",
+            "Word_Count",
+            "Character_Count"
+        ]
+    },
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Zero_Rubric_Ratio",
+        "Full_Rubric_Ratio",
+        "Partial_Rubric_Ratio",
+        "Rubric_Score_Std",
+        "Min_Rubric_Score",
+        "Max_Rubric_Score",
+        "Arithmetic_Error",
+        "ASL_Zero_Rubric_Ratio",
+        "ASL_Full_Rubric_Ratio",
+        "ASL_Partial_Rubric_Ratio",
+        "ASL_Rubric_Score_Std",
+        "ASL_Min_Rubric_Score",
+        "ASL_Max_Rubric_Score",
+        "ASL_Arithmetic_Error",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference",
+        "Model_Difference_Zero_Rubric_Ratio",
+        "Model_Difference_Full_Rubric_Ratio",
+        "Model_Difference_Partial_Rubric_Ratio",
+        "Model_Difference_Rubric_Score_Std",
+        "Model_Difference_Min_Rubric_Score",
+        "Model_Difference_Max_Rubric_Score",
+        "Potential Mark",
+        "Word_Count",
+        "Character_Count"
+    ],
+    "global_fusion_objective": "Training MAE minimization with weights in [0,1]",
+    "gpu_required": false,
+    "historical_split_policy": "Not treated as an independent unseen test set",
+    "hyperparameter_selection": "Inner cross-validation only",
+    "inner_validation_policy": "Repeat duplicate purging in every inner fold",
+    "linear_calibration": "Linear regression on static ensemble score",
+    "methods": [
+        "Qwen_Only",
+        "ASL_Only",
+        "Static_Ensemble",
+        "Global_Weighted_Fusion",
+        "Linear_Calibration",
+        "Mean_Residual_Correction",
+        "Direct_ML_Prediction",
+        "Residual_ML_Prediction",
+        "Adaptive_Weighted_Fusion"
+    ],
+    "model_grids": {
+        "ExtraTrees": {
+            "max_depth": [
+                3,
+                5,
+                8,
+                null
+            ],
+            "min_samples_leaf": [
+                5,
+                10,
+                20
+            ],
+            "n_estimators": [
+                200
+            ]
+        },
+        "GradientBoosting": {
+            "learning_rate": [
+                0.03,
+                0.1
+            ],
+            "max_depth": [
+                2,
+                3
+            ],
+            "min_samples_leaf": [
+                5,
+                10
+            ],
+            "n_estimators": [
+                100,
+                200
+            ]
+        },
+        "RandomForest": {
+            "max_depth": [
+                3,
+                5,
+                8,
+                null
+            ],
+            "min_samples_leaf": [
+                5,
+                10,
+                20
+            ],
+            "n_estimators": [
+                200
+            ]
+        },
+        "Ridge": {
+            "alpha": [
+                0.01,
+                0.1,
+                1.0,
+                10.0,
+                100.0
+            ]
+        }
+    },
+    "model_selection": {
+        "aggregation": "Pooled inner out-of-fold predictions",
+        "candidate_order": [
+            "Ridge",
+            "RandomForest",
+            "ExtraTrees",
+            "GradientBoosting"
+        ],
+        "metric": "MAE",
+        "selection_scope": "Outer training data only",
+        "tie_break": "First candidate in fixed grid order"
+    },
+    "n_features": 28,
+    "n_responses": 1356,
+    "new_llm_calls": 0,
+    "prediction_range": [
+        0.0,
+        1.0
+    ],
+    "prediction_strategies": [
+        "Direct_ML",
+        "Residual_ML",
+        "Adaptive_Fusion"
+    ],
+    "preprocessing": "Fit exclusively on training folds",
+    "primary_comparator": "Static_Ensemble",
+    "primary_evaluation": {
+        "duplicate_purging": true,
+        "inner_group": "Question_ID",
+        "method": "Nested Leave-One-Question-Out",
+        "outer_folds": 6
+    },
+    "primary_feature_set": "Full_Features",
+    "primary_method": "Residual_ML",
+    "primary_metric": "MAE",
+    "project": "Rubric-Aware Residual Learning",
+    "protocol_version": "RARL_v1.0",
+    "provenance_evidence_locations": 0,
+    "provenance_status": "Numerical reconstruction requires a saved audit report",
+    "qwk_rounding": "numpy.rint",
+    "qwk_scale": 100,
+    "random_seed": 42,
+    "secondary_evaluation": {
+        "duplicate_purging": true,
+        "inner_group": "Question_ID",
+        "interpretation": "Exploratory",
+        "method": "Leave-One-Course-Out",
+        "outer_folds": 2
+    },
+    "secondary_metrics": [
+        "RMSE",
+        "QWK",
+        "Pearson",
+        "Spearman",
+        "R2",
+        "Signed_Error",
+        "Within_10_Percent",
+        "Within_20_Percent"
+    ],
+    "software_versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "python": "3.13.18",
+        "scikit_learn": "1.6.1"
+    },
+    "statistical_plan": {
+        "additional_comparisons": [
+            "Residual_ML versus Direct_ML",
+            "Residual_ML versus Adaptive_Fusion",
+            "Residual_ML versus Linear_Calibration",
+            "Residual_ML versus Global_Weighted_Fusion",
+            "Residual_ML versus Mean_Residual_Correction",
+            "Residual_ML versus Median_Residual_Correction"
+        ],
+        "bootstrap": {
+            "cluster": "Group_Key",
+            "confidence_level": 0.95,
+            "interpretation": "Conditional on fitted models and observed questions",
+            "iterations": 10000,
+            "stratification": "Question_ID"
+        },
+        "cross_course_inference": "Descriptive and exploratory only",
+        "multiple_comparison_correction": "Holm",
+        "paired_predictions": true,
+        "primary_aggregation": "Pooled out-of-fold responses",
+        "primary_comparison": "Residual_ML versus Static_Ensemble",
+        "primary_metric": "MAE",
+        "question_level_test": "Exact paired sign-flip test; exploratory because outer training sets overlap",
+        "secondary_aggregation": "Equal-weight question-level MAE",
+        "significance_level": 0.05
+    },
+    "status": "LOCKED_FOR_MODEL_EXPERIMENTS",
+    "step": 6
+}

@@ -1,0 +1,9 @@
+﻿Filename,Caption
+Figure_01_Overall_Grading_Performance.png,Cross-question MAE for the baseline calibration methods and the three nested-selected learning strategies using all 28 features. Lower MAE indicates better performance.
+Figure_02_Learning_Strategy_Comparison.png,"Cross-question MAE across the four ML algorithms and the nested-selected model for direct prediction, residual learning, and adaptive fusion. Algorithm and hyperparameter selection use only inner folds."
+Figure_03_Feature_Ablation_Heatmap.png,Cross-question MAE across six unique feature sets and three nested-selected learning strategies. Identical feature-set aliases are excluded.
+Figure_04_Generalization_Performance.png,Cross-question and cross-course MAE using all 28 features. Cross-course results are exploratory because only two courses are available.
+Figure_05_Statistical_Forest_Plot.png,"Paired MAE gains relative to the static ensemble with unadjusted 95% percentile confidence intervals from 10,000 question-stratified cluster bootstrap replications. Reported p-values are Holm-adjusted. Inference is conditional on the fitted models and observed questions."
+Figure_06_Question_Level_Improvement.png,Question-level MAE gains relative to the static ensemble. Positive values indicate improvement; negative values indicate deterioration.
+Figure_07_Response_Level_Outcomes.png,"Percentage of responses for which each method reduces, preserves, or increases absolute grading error relative to the static ensemble."
+Figure_08_Course_Level_Performance.png,MAE for each held-out course. Learning strategies use all 28 features and nested algorithm selection. Results are descriptive rather than population-level statistical inference.

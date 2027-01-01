@@ -1,0 +1,35 @@
+{
+    "step": 9,
+    "status": "PASS",
+    "strategy": "Residual_ML",
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "random_seed": 42,
+    "models": [
+        "Ridge",
+        "RandomForest",
+        "ExtraTrees",
+        "GradientBoosting"
+    ],
+    "feature_count": 28,
+    "outer_folds": 6,
+    "hyperparameter_evaluations": 270,
+    "prediction_count": 6780,
+    "primary_model": "Nested_Selected",
+    "paired_evaluation_integrity": true,
+    "elapsed_seconds": 655.4075918130002,
+    "new_llm_calls": 0,
+    "gpu_required": false,
+    "outputs": {
+        "Residual_ML_Predictions.csv": "f48c066d9a1a281eaf73ba6278e788984804f17019781b2b3483362076ba7e67",
+        "Residual_ML_Parameters.csv": "b94a97d97005d5969b3b9dc9f624ab3e2e64acf7d1faea3324d582bf0c94727e",
+        "Residual_ML_Hyperparameter_Search.csv": "36db8ebcee9b211eb729e666bab086ccd546cb2caa6e336c0be9e6150d07900d",
+        "Residual_ML_Overall.csv": "3f4251ee29b55b858f74e01fb52db4debed92f19f1beeece94b62d19cb376184",
+        "Residual_ML_By_Question.csv": "cf96d0df7b9655bbdccd7b1f807bfb6213faa1365b140a7b212349bd4e89894f",
+        "Residual_ML_Macro.csv": "f93f359f669283c14a966fc4963acd187424125a4631d7b3eacfc13f0fabe1f7",
+        "Residual_ML_Algorithm_Selection.csv": "2fea45f22b6b036407a3b094c2dc097fedd8f97ff0f9b9f0dd1c0e2a9f30074c",
+        "Direct_vs_Residual_Comparison.csv": "0ad4cc0411c6b30de65c6424b4d010423ba6b4870b6557b3fc33630d89add0c8",
+        "Residual_Correction_Effectiveness.csv": "22f5d0dcd105271e691d6d63d80bfa3b09f3a371ac8bbc74d94b62efbfa05ea0",
+        "Combined_Results_Step_09.csv": "83726acbc1158ddf5c314bca83c48c5c467e69e8344ef36a93cc685186a16ab9"
+    }
+}

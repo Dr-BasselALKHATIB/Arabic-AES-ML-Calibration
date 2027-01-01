@@ -1,0 +1,24 @@
+{
+    "step": 3,
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "evaluation_scope": "Full dataset descriptive baselines",
+    "responses": 1356,
+    "primary_metric": "MAE",
+    "reference": "Human_Mean",
+    "qwk_scale": 20,
+    "qwk_rounding": "numpy.rint",
+    "large_error_tolerance": 0.2,
+    "numerical_tolerance": 1e-12,
+    "residual_target": "Human_Mean - Ensemble_Score",
+    "residual_summary": {
+        "mean": -0.06740919985250737,
+        "std": 0.1754436524977161,
+        "min": -0.9,
+        "max": 0.5000000000000001,
+        "positive_rate": 0.26991150442477874,
+        "negative_rate": 0.5730088495575221,
+        "zero_rate": 0.1570796460176991
+    },
+    "best_descriptive_baseline": "Static_Ensemble",
+    "best_descriptive_baseline_mae": 0.14026133849557523
+}

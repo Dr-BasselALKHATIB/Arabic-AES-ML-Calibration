@@ -1,0 +1,2 @@
+﻿Reference,Prediction,N,MAE,RMSE,QWK,Pearson,Spearman,R2,Mean_Reference,Mean_Prediction,Signed_Error,Overgrading_Rate,Undergrading_Rate,Exact_Agreement,Within_10_Percent,Within_20_Percent,Large_Error_Rate,Median_Absolute_Error,P90_Absolute_Error
+Human A,Human B,1356,0.174418326,0.237044444,0.6937269995,0.7141929621,0.6532837024,0.3316339324,0.6823644912,0.6119837758,-0.07038071534,0.2603244838,0.48820059,0.2514749263,0.5051622419,0.7293510324,0.2706489676,0.1,0.4

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the original AR-AES dataset."
+title: "Arabic AES ML Calibration"
+type: software
+authors:
+  - name: "Arabic AES ML Calibration contributors"
+license: MIT
+references:
+  - type: article
+    title: "Automated essay scoring in Arabic: a dataset and analysis of a BERT-based system"
+    authors:
+      - family-names: Ghazawi
+        given-names: Rayed
+      - family-names: Simpson
+        given-names: Edwin
+    year: 2024
+    url: "https://arxiv.org/abs/2407.11212"

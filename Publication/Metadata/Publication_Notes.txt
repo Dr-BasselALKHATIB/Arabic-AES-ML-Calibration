@@ -1,0 +1,45 @@
+RARL — Publication Notes
+
+1. The primary prespecified comparison is Residual ML
+   versus Static Ensemble, using all 28 features and
+   nested model selection.
+
+2. The primary comparison did not reach statistical
+   significance.
+
+3. Adaptive Fusion and Median Residual Correction
+   achieved significant conditional improvements
+   over Static Ensemble after Holm correction.
+
+4. Bootstrap inference is conditional on fitted
+   out-of-fold models and observed questions.
+
+5. The six question-level folds have overlapping
+   training sets and cannot be treated as independent
+   external replications.
+
+6. Student-level dependence cannot be excluded.
+
+7. Cross-course analysis is exploratory and
+   descriptive because only two courses are available.
+
+8. Feature-set comparisons are exploratory.
+   Identical feature-set aliases are not treated
+   as independent experiments.
+
+9. All reported QWK values use the locked convention:
+   normalized scores rounded to 101 categories
+   ranging from 0 to 100.
+
+10. Bootstrap confidence intervals are individual
+    percentile intervals, not multiplicity-adjusted.
+
+11. No new LLM calls or model training were required
+    to generate these publication materials.
+
+12. Feature-source reconstruction and dataset
+    redistribution permissions must be verified
+    before the public reproducibility release.
+
+13. Publication table numbering is provisional
+    and may change during manuscript preparation.

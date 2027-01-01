@@ -1,0 +1,30 @@
+{
+    "step": 8,
+    "status": "PASS",
+    "strategy": "Direct_ML",
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "random_seed": 42,
+    "models": [
+        "Ridge",
+        "RandomForest",
+        "ExtraTrees",
+        "GradientBoosting"
+    ],
+    "feature_count": 28,
+    "outer_folds": 6,
+    "hyperparameter_evaluations": 270,
+    "prediction_count": 6780,
+    "elapsed_seconds": 631.7294353380003,
+    "new_llm_calls": 0,
+    "gpu_required": false,
+    "outputs": {
+        "Direct_ML_Predictions.csv": "11aedad1aa32f675eb6906dfce81bba9f685978605af13a62406bf7b59996a48",
+        "Direct_ML_Parameters.csv": "076ab77c65c1753f6674444a0722297bced4bf534ac6e3019082f4c1397843f3",
+        "Direct_ML_Hyperparameter_Search.csv": "5308f4e8a9c6ec4ee3982aa19c4790cbf8dd2eefac7dc7c72e11e361cc60d211",
+        "Direct_ML_Overall.csv": "45770d5036531d4c3cc0f3328d7781396fc91235e763fc3c2a13dfc018f296fb",
+        "Direct_ML_By_Question.csv": "0d12d1cdb564961e139a4e2a2bfd2fdae9944a3d111a912f891d64a6424288f7",
+        "Direct_ML_Macro.csv": "20881cb68ab257864968b375403de561e9f86a1af874253e3d04726ca803d512",
+        "Direct_ML_Algorithm_Selection.csv": "672780e7ab1710aa63b3719689b35b5f42680a91e4c1bffd1fe15d3e03c279df"
+    }
+}

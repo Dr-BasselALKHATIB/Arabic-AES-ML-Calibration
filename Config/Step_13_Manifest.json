@@ -1,0 +1,56 @@
+{
+    "step": 13,
+    "status": "PASS",
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "random_seed": 42,
+    "bootstrap_replications": 10000,
+    "confidence_level": 0.95,
+    "alpha": 0.05,
+    "bootstrap_unit": "Group_Key",
+    "bootstrap_stratification": "Question_ID",
+    "bootstrap_question_weighting": "Fixed observed question proportions",
+    "bootstrap_p_value": "Two-sided centered bootstrap approximation",
+    "confidence_interval_method": "Percentile",
+    "confidence_intervals_adjusted": false,
+    "multiple_comparison_correction": "Holm within each comparison family",
+    "primary_comparison": {
+        "candidate": "Residual_ML",
+        "reference": "Static_Ensemble",
+        "feature_set": "Full_Features",
+        "model": "Nested_Selected",
+        "protocol": "Cross_Question"
+    },
+    "comparison_count": 32,
+    "planned_comparisons": 7,
+    "exploratory_strategy_comparisons": 7,
+    "exploratory_ablation_comparisons": 18,
+    "question_sign_flip": {
+        "questions": 6,
+        "permutations": 64,
+        "interpretation": "Exploratory"
+    },
+    "cross_course_inference": "Descriptive_Only",
+    "inference_limitations": [
+        "Conditional on fitted out-of-fold models",
+        "Conditional on the observed questions",
+        "Overlapping training folds are not independent",
+        "Student-level dependence cannot be excluded",
+        "Only two courses are available"
+    ],
+    "new_model_training": false,
+    "new_llm_calls": 0,
+    "gpu_required": false,
+    "elapsed_seconds": 15.021746363996499,
+    "outputs": {
+        "Statistical_All_Comparisons.csv": "a9956dea07fd93e8a33956a8c6ee3b7c0c6ba6905ebf4946c16f49a8848eb667",
+        "Statistical_Primary_Comparison.csv": "0cde1525b2c293ded79b51197f715ece77522f845f2dee43ee4287eda0b3bfa6",
+        "Statistical_Planned_Comparisons.csv": "a3294d028bd8e3f8ca36544ddb730dab4265cc28eec9f6b016757aa1ed194af8",
+        "Statistical_Strategy_Comparisons.csv": "e9113f15744bc43ca54748ca9055fb0c3af18375d556a9f0e9e218fa34ee86fb",
+        "Statistical_Ablation_Comparisons.csv": "0f794cc3bcb5920adfb8668f303a48b20658ee0a39a4bad7bd31bd0a4ed7c67d",
+        "Statistical_By_Question.csv": "3a82cffea42255b051d167280afb8860a00a98417a029ba256174b0441535d74",
+        "Statistical_Question_Gains.csv": "e39347d9fd90b082479772e79af6cae656b29d216e59a17c349c482cf41c3f5b",
+        "Statistical_Cross_Course_Descriptive.csv": "12c7b7db64e10d9cdd0a9281768509c306cd4615854129a169fff6170768476c",
+        "Statistical_Summary.csv": "6f82e002b00a49a1eebf023ec20cb151811c3030a6ba16533e03b91bc58e7934"
+    }
+}

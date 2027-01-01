@@ -1,0 +1,127 @@
+{
+    "project": "Rubric-Aware Residual Learning",
+    "step": 5,
+    "status": "Draft pending feature provenance review",
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "random_seed": 42,
+    "primary_metric": "MAE",
+    "secondary_metrics": [
+        "RMSE",
+        "QWK",
+        "Pearson",
+        "Spearman",
+        "R2",
+        "Signed_Error",
+        "Within_10_Percent",
+        "Within_20_Percent"
+    ],
+    "primary_evaluation": {
+        "method": "Nested Leave-One-Question-Out",
+        "outer_folds": 6,
+        "inner_group": "Question_ID",
+        "duplicate_purging": true
+    },
+    "secondary_evaluation": {
+        "method": "Leave-One-Course-Out",
+        "outer_folds": 2,
+        "inner_group": "Question_ID",
+        "interpretation": "Exploratory",
+        "duplicate_purging": true
+    },
+    "inner_validation_policy": "Repeat duplicate purging in every inner fold",
+    "historical_split_policy": "Not treated as an independent unseen test set",
+    "preprocessing": "Fit exclusively on training folds",
+    "hyperparameter_selection": "Inner cross-validation only",
+    "feature_selection": "Training folds only",
+    "prediction_range": [
+        0.0,
+        1.0
+    ],
+    "feature_sets": {
+        "Scores_Only": [
+            "Qwen_Score",
+            "ASL_Score"
+        ],
+        "Scores_and_Response": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Potential Mark",
+            "Word_Count",
+            "Character_Count"
+        ],
+        "Scores_and_Rubrics": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Zero_Rubric_Ratio",
+            "Full_Rubric_Ratio",
+            "Partial_Rubric_Ratio",
+            "Rubric_Score_Std",
+            "Min_Rubric_Score",
+            "Max_Rubric_Score",
+            "Arithmetic_Error",
+            "ASL_Zero_Rubric_Ratio",
+            "ASL_Full_Rubric_Ratio",
+            "ASL_Partial_Rubric_Ratio",
+            "ASL_Rubric_Score_Std",
+            "ASL_Min_Rubric_Score",
+            "ASL_Max_Rubric_Score",
+            "ASL_Arithmetic_Error"
+        ],
+        "Full_Features": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Ensemble_Score",
+            "Zero_Rubric_Ratio",
+            "Full_Rubric_Ratio",
+            "Partial_Rubric_Ratio",
+            "Rubric_Score_Std",
+            "Min_Rubric_Score",
+            "Max_Rubric_Score",
+            "Arithmetic_Error",
+            "ASL_Zero_Rubric_Ratio",
+            "ASL_Full_Rubric_Ratio",
+            "ASL_Partial_Rubric_Ratio",
+            "ASL_Rubric_Score_Std",
+            "ASL_Min_Rubric_Score",
+            "ASL_Max_Rubric_Score",
+            "ASL_Arithmetic_Error",
+            "Model_Score_Disagreement",
+            "Model_Score_Signed_Difference",
+            "Model_Difference_Zero_Rubric_Ratio",
+            "Model_Difference_Full_Rubric_Ratio",
+            "Model_Difference_Partial_Rubric_Ratio",
+            "Model_Difference_Rubric_Score_Std",
+            "Model_Difference_Min_Rubric_Score",
+            "Model_Difference_Max_Rubric_Score",
+            "Potential Mark",
+            "Word_Count",
+            "Character_Count"
+        ]
+    },
+    "methods": [
+        "Qwen_Only",
+        "ASL_Only",
+        "Static_Ensemble",
+        "Global_Weighted_Fusion",
+        "Linear_Calibration",
+        "Mean_Residual_Correction",
+        "Direct_ML_Prediction",
+        "Residual_ML_Prediction",
+        "Adaptive_Weighted_Fusion"
+    ],
+    "primary_comparator": "Static_Ensemble",
+    "new_llm_calls": 0,
+    "gpu_required": false,
+    "provenance_evidence_locations": 0,
+    "derived_feature_checks": {
+        "Signed_Model_Difference": true,
+        "Zero_Rubric_Ratio": true,
+        "Full_Rubric_Ratio": true,
+        "Partial_Rubric_Ratio": true,
+        "Rubric_Score_Std": true,
+        "Min_Rubric_Score": true,
+        "Max_Rubric_Score": true
+    },
+    "cross_question_texts": 0,
+    "cross_course_texts": 0
+}

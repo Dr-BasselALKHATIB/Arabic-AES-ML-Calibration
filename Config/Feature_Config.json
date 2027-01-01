@@ -1,0 +1,98 @@
+{
+    "step": 4,
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "feature_groups": {
+        "Overall_Model_Scores": [
+            "Qwen_Score",
+            "ASL_Score",
+            "Ensemble_Score"
+        ],
+        "Qwen_Rubric_Features": [
+            "Zero_Rubric_Ratio",
+            "Full_Rubric_Ratio",
+            "Partial_Rubric_Ratio",
+            "Rubric_Score_Std",
+            "Min_Rubric_Score",
+            "Max_Rubric_Score",
+            "Arithmetic_Error"
+        ],
+        "ASL_Rubric_Features": [
+            "ASL_Zero_Rubric_Ratio",
+            "ASL_Full_Rubric_Ratio",
+            "ASL_Partial_Rubric_Ratio",
+            "ASL_Rubric_Score_Std",
+            "ASL_Min_Rubric_Score",
+            "ASL_Max_Rubric_Score",
+            "ASL_Arithmetic_Error"
+        ],
+        "Cross_Model_Disagreement": [
+            "Model_Score_Disagreement",
+            "Model_Score_Signed_Difference",
+            "Model_Difference_Zero_Rubric_Ratio",
+            "Model_Difference_Full_Rubric_Ratio",
+            "Model_Difference_Partial_Rubric_Ratio",
+            "Model_Difference_Rubric_Score_Std",
+            "Model_Difference_Min_Rubric_Score",
+            "Model_Difference_Max_Rubric_Score"
+        ],
+        "Response_Characteristics": [
+            "Potential Mark",
+            "Word_Count",
+            "Character_Count"
+        ]
+    },
+    "features": [
+        "Qwen_Score",
+        "ASL_Score",
+        "Ensemble_Score",
+        "Zero_Rubric_Ratio",
+        "Full_Rubric_Ratio",
+        "Partial_Rubric_Ratio",
+        "Rubric_Score_Std",
+        "Min_Rubric_Score",
+        "Max_Rubric_Score",
+        "Arithmetic_Error",
+        "ASL_Zero_Rubric_Ratio",
+        "ASL_Full_Rubric_Ratio",
+        "ASL_Partial_Rubric_Ratio",
+        "ASL_Rubric_Score_Std",
+        "ASL_Min_Rubric_Score",
+        "ASL_Max_Rubric_Score",
+        "ASL_Arithmetic_Error",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference",
+        "Model_Difference_Zero_Rubric_Ratio",
+        "Model_Difference_Full_Rubric_Ratio",
+        "Model_Difference_Partial_Rubric_Ratio",
+        "Model_Difference_Rubric_Score_Std",
+        "Model_Difference_Min_Rubric_Score",
+        "Model_Difference_Max_Rubric_Score",
+        "Potential Mark",
+        "Word_Count",
+        "Character_Count"
+    ],
+    "feature_count": 28,
+    "direct_target": "Human_Mean",
+    "residual_target": "Human_Mean - Ensemble_Score",
+    "base_score": "Ensemble_Score",
+    "grouping_variables": {
+        "response": "Group_Key",
+        "question": "Question_ID",
+        "course": "Course_Name"
+    },
+    "constant_features": [],
+    "high_correlation_pairs": 4,
+    "leakage_screening": {
+        "forbidden_features_detected": [],
+        "source_provenance_audit": "Pending"
+    },
+    "derived_feature_checks": {
+        "ensemble_score": true,
+        "absolute_model_disagreement": true,
+        "qwen_rubric_ratios": true,
+        "asl_rubric_ratios": true,
+        "residual_reconstruction": true
+    },
+    "preprocessing_policy": "Fit transformations on training folds only",
+    "feature_selection_policy": "Perform selection within training folds only"
+}

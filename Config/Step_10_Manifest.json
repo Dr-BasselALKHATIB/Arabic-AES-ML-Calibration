@@ -1,0 +1,38 @@
+{
+    "step": 10,
+    "status": "PASS",
+    "strategy": "Adaptive_Fusion",
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "random_seed": 42,
+    "models": [
+        "Ridge",
+        "RandomForest",
+        "ExtraTrees",
+        "GradientBoosting"
+    ],
+    "feature_count": 28,
+    "outer_folds": 6,
+    "hyperparameter_evaluations": 270,
+    "prediction_count": 6780,
+    "oracle_diagnostic_only": true,
+    "convex_fusion_integrity": true,
+    "paired_evaluation_integrity": true,
+    "elapsed_seconds": 615.0923466430004,
+    "new_llm_calls": 0,
+    "gpu_required": false,
+    "outputs": {
+        "Adaptive_Fusion_Predictions.csv": "d67417ad71f906d00df6fdc5d2ab6002fe73e510306b1996d278aadd1d9c3003",
+        "Adaptive_Fusion_Parameters.csv": "bb651d34ab59a7d7248f0fc7f015f8af9a16bbc36083da4e5dea11fa5938ff77",
+        "Adaptive_Fusion_Hyperparameter_Search.csv": "7934be6009635f5973d661dd881fa4ecabbd76404ff272e36fff3507ea80d8f0",
+        "Adaptive_Fusion_Overall.csv": "8ad0b9e2d141aec91beaa3af24b2754f3be37b88b03cf69a2d885272f03bf3c5",
+        "Adaptive_Fusion_By_Question.csv": "0b7684c1c08c3759e890296c10622dcc615d82d598849b0eab8e2df02dcaef21",
+        "Adaptive_Fusion_Macro.csv": "c58dae291ac4afa8d9c15a2322190e8d302b610ddf266f93ec26b4d398a32e28",
+        "Adaptive_Fusion_Algorithm_Selection.csv": "41f1911cb1f2fb397b4c107538607ad50a7f36511c754dbe3acd70be2681d917",
+        "Adaptive_Fusion_Weight_Statistics.csv": "c2796ab14a7915cb48741aed59855a1d213f53f8817f9a8666a7f7c0ffa31259",
+        "Oracle_Fusion_Diagnostic.csv": "afb2a0c6e91f134fadb99dc6055bf731fe5bcc3d8a4d623c50d88cd697d6827a",
+        "Three_Strategy_Comparison.csv": "4fb3954629793a42177f8a951bf91679352384a26ac6eeddfd550c95cd0de4c3",
+        "Nested_Strategy_Comparison.csv": "1735bf80bc1a4836a5b5e2f08ca549dd33d2cc519ca89db3c86c91b64d4a703d",
+        "Combined_Results_Step_10.csv": "54bb60452f4ae7f52a6d33350a2d80366386171867e9644a6cf6e70a186dd352"
+    }
+}

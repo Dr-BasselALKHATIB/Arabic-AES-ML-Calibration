@@ -1,0 +1,52 @@
+{
+    "step": 11,
+    "status": "PASS",
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "random_seed": 42,
+    "strategies": [
+        "Direct_ML",
+        "Residual_ML",
+        "Adaptive_Fusion"
+    ],
+    "models": [
+        "Ridge",
+        "RandomForest",
+        "ExtraTrees",
+        "GradientBoosting"
+    ],
+    "named_feature_sets": 8,
+    "unique_feature_sets": 6,
+    "feature_aliases": {
+        "Scores_Only": "Scores_Only",
+        "Scores_Response": "Scores_Response",
+        "Scores_Rubrics": "Scores_Rubrics",
+        "Scores_All_Rubrics": "Scores_All_Rubrics",
+        "Full_Features": "Full_Features",
+        "Without_Rubrics": "Scores_Response",
+        "Without_Response": "Scores_All_Rubrics",
+        "Without_Cross_Model_Differences": "Without_Cross_Model_Differences"
+    },
+    "outer_folds": 6,
+    "unique_strategy_feature_experiments": 18,
+    "new_experiments_this_run": 15,
+    "resumed_experiments_this_run": 0,
+    "reused_full_feature_experiments": 3,
+    "prediction_count": 162720,
+    "elapsed_seconds_this_run": 7220.683354485001,
+    "new_llm_calls": 0,
+    "gpu_required": false,
+    "outputs": {
+        "Ablation_Feature_Sets.csv": "ed45a8d063ae1429790638f30ff2ec0f211aa9d9ba2321d9c018dd076cf2d5cc",
+        "Ablation_Predictions.csv": "53fca7e1dc5e7530e7dd0f730bc63e54ea97232cda981e2f478d5da4c5bbbd53",
+        "Ablation_Parameters.csv": "b6c5f377b087685fd7e37a0c98907b1d3147a637ddeaf6f6ce7b7baa4a82fd47",
+        "Ablation_Hyperparameter_Search.csv": "6e18a264e1d6d34fd7b2804be02052a5753d72ef55ac3cc7866c3cc5687624fa",
+        "Ablation_Overall.csv": "f6b1a3277f677ae8871318844fd32fc535a45d99ad33bb779559452c51507d8d",
+        "Ablation_By_Question.csv": "ee55e5c661d2ad4b259527ad6fed6b94c689611ba203338d521cf83f3ec27d74",
+        "Ablation_Macro.csv": "4a126b43fd22f368ac8a08793a86a4262455ee37d3f0743b578ef14799b98caf",
+        "Ablation_Nested_Comparison.csv": "5a41e27b7e580b2b89a274844705a534a7cbb543e819a1a8309f8dffdcfe25f3",
+        "Ablation_Feature_Contribution.csv": "db6125bf02af99166db2bdf7cd84f0dfae0143758b8cde6549177e5e57a7ef32",
+        "Ablation_Nested_MAE.csv": "08586aec55eeec76ae3314542e63e258fceb28041f9af48c8500ad6891b45f3c",
+        "Ablation_Nested_QWK.csv": "c1b16dee98d473e9b2ae8433d75bda31954ec24ee4cc1e231d758bf71c8ce0d3"
+    }
+}

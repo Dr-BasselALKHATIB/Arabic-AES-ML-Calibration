@@ -1,0 +1,28 @@
+{
+    "step": 7,
+    "status": "PASS",
+    "dataset_sha256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+    "protocol_sha256": "3ed869ee5c92346a423161eb778a327417ecc2f12946e262488fc3bb488978cd",
+    "random_seed": 42,
+    "qwk_scale": 100,
+    "methods": [
+        "Qwen_Only",
+        "ASL_Only",
+        "Static_Ensemble",
+        "Global_Weighted_Fusion",
+        "Linear_Calibration",
+        "Mean_Residual_Correction",
+        "Median_Residual_Correction"
+    ],
+    "prediction_count": 18984,
+    "global_fusion_tie_break": "Closest optimal weight to 0.5",
+    "new_llm_calls": 0,
+    "gpu_required": false,
+    "outputs": {
+        "Baseline_Calibration_Predictions.csv": "b83c42b163c64ca04e36bacff54cd18d7b32cba633a2e9e41c7f42ac1094fc59",
+        "Baseline_Calibration_Parameters.csv": "3e3e715ba43224729b0e03a2cf20635b6e59d66366a303675294f52887044b95",
+        "Baseline_Calibration_Overall.csv": "932292a77caec6a2e7f3be7d6053a733e11853008e322b52fa825625ce30c506",
+        "Baseline_Calibration_By_Fold.csv": "aa63c6fe0e7fe9149a86a9b3f4a14ddf0ff90f81752f683d7f361d1aeaf42f74",
+        "Baseline_Calibration_Macro.csv": "59324f563cdae77ebb8ddde57e73c69429e8cf9ae785badc3a07257541562af4"
+    }
+}
